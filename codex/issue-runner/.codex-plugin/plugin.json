@@ -5,10 +5,10 @@
   "author": {
     "name": "Bryan Frias",
     "email": "bryanfrias95@gmail.com",
-    "url": "https://github.com/bman95"
+    "url": "https://github.com/byfrias"
   },
-  "homepage": "https://github.com/bman95/claude-issue-runner-plugin",
-  "repository": "https://github.com/bman95/claude-issue-runner-plugin",
+  "homepage": "https://github.com/byfrias/claude-issue-runner-plugin",
+  "repository": "https://github.com/byfrias/claude-issue-runner-plugin",
   "license": "MIT",
   "keywords": [
     "github",
@@ -30,7 +30,7 @@
       "Interactive",
       "Write"
     ],
-    "websiteURL": "https://github.com/bman95/claude-issue-runner-plugin",
+    "websiteURL": "https://github.com/byfrias/claude-issue-runner-plugin",
     "defaultPrompt": [
       "Plan this feature as runnable GitHub issues.",
       "Run the open GitHub issue queue.",

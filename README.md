@@ -46,7 +46,7 @@ Orchestrated runs (`issue-runner` on two or more issues, or `--plan`) keep their
 Install from the marketplace, then reload plugins:
 
 ```
-/plugin marketplace add bman95/claude-issue-runner-plugin
+/plugin marketplace add byfrias/claude-issue-runner-plugin
 /plugin install issue-runner@bman95-plugins
 /reload-plugins
 ```
